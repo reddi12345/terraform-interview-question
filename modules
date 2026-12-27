@@ -1,0 +1,2 @@
+Why do we use Terraform modules in real-time projects?
+"We use Terraform modules to create reusable, maintainable, and standardized infrastructure. Instead of writing the same resource configuration multiple times, we create a module once and reuse it across Dev, QA, and Production environments by passing different variables."
